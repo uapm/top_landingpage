@@ -1,1 +1,33 @@
-/* empty for now */
+body {
+	display: flex;
+	flex-flow: column nowrap;
+	font-family: "Roboto", sans-serif;
+	font-size: 16px;
+	margin: 0;
+}
+
+ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	font-size: 16px;
+	font-weight: 100;
+	gap: 8px;
+}
+
+.header,
+.hero,
+.footer {
+	background-color: #1F2937;
+	color: #eee;
+}
+
+.header { 
+	display: flex;
+	justify-content: space-between;
+	padding: 16px 100px;
+	font-size: 18px;
+	font-weight: 900;
+}
+
