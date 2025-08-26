@@ -74,6 +74,7 @@ button {
 	color: white;
 	font-weight: 900;
 	font-size: 14px;
+	margin-bottom: 70px;
 }
 
 h3 {
@@ -87,7 +88,7 @@ h3 {
 	display: flex;
 	flex-flow: row wrap;
 	justify-content: center;
-	gap: 30px;
+	gap: 50px;
 }
 
 .card
@@ -105,4 +106,63 @@ img {
 	padding: 0;
 }
 
+.card
+p {
+	color: #1F2937;
+	text-align: center;
+}
 
+.quote {
+	margin-top: 50px;
+	background-color: #E5E7EB;
+	padding: 100px 300px;
+	
+}
+
+.quote
+p {
+	color: #1F2937;
+	font-weight: lighter;
+	font-style: italic;
+	font-size: 36px;
+	text-align: center;
+}
+
+.quote
+p.author {
+	font-weight: bold;
+	font-size: 18px;
+	text-align: right;
+}
+
+.cta {
+	background-color: #3882F6;
+	margin: 100px 200px;
+	padding: 50px;
+	border-radius: 15px;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+
+.cta
+button {
+	margin: 0;
+	border: white 1px solid;
+}
+
+h4 { 
+	color: white;
+	margin: 0;
+	font-size: 20px;
+}
+
+.ctaleft {
+	display: flex;
+	justify-content: center;
+	flex-flow: column nowrap;
+}
+
+div.footer {
+	text-align: center;
+}
